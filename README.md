@@ -22,12 +22,3 @@
 - **Backend:** Python, FastAPI, Uvicorn, Pydantic, `python-dotenv`, `adaption` SDK
 - **Deployment:** Vercel (frontend) & Render (backend)
 
-## Local Setup
-
-### 1. Backend
-
-```bash
-cd backend
-python3 -m venv venv
-source venv/bin/activate
-pip install fastapi uvicorn adaption python-dotenv pydantic
