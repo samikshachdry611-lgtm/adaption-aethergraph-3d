@@ -70,3 +70,7 @@ def synthesize_3d_graph(req: SynthesizeRequest):
         return json.loads(raw)
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
+@app.get("/")
+def read_root():
+    return {"status": "ok", "service": "AetherGraph 3D API"}
